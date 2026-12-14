@@ -3,6 +3,8 @@ import { getProject, getProjectPath, homeWorkSlugs } from '../../data/projects';
 import { resetScrollInstant } from '../../utils/resetScroll';
 
 function WorkTags({ tags }) {
+  if (!tags?.length) return null;
+
   return (
     <div className="work-tags">
       {tags.map((tag) => (
@@ -24,18 +26,20 @@ function WorkRowView() {
 
 function WorkRow({ slug, to, title, description, tags, cover, coverAlt }) {
   const inner = (
-    <div className="work-body">
+    <div className={cover ? 'work-body' : 'work-body work-body-text'}>
       <div className="work-left">
         <h3 className="work-row-title">{title}</h3>
         <p className="work-desc">{description}</p>
         <WorkTags tags={tags} />
         <WorkRowView />
       </div>
-      <div className="work-right">
-        <div className="work-cover">
-          <img src={cover} alt={coverAlt} loading="lazy" decoding="async" />
+      {cover ? (
+        <div className="work-right">
+          <div className="work-cover">
+            <img src={cover} alt={coverAlt} loading="lazy" decoding="async" />
+          </div>
         </div>
-      </div>
+      ) : null}
     </div>
   );
 

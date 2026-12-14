@@ -377,6 +377,10 @@ nav {
   align-items: center;
 }
 
+.work-body-text {
+  grid-template-columns: 1fr;
+}
+
 .work-left {
   display: flex;
   flex-direction: column;

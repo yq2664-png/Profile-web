@@ -6,8 +6,10 @@ import SyntheticContent from './SyntheticContent';
 import UndergraduateContent from './UndergraduateContent';
 import UOSContent from './UOSContent';
 import SignalContent from './SignalContent';
+import EvilDesignContent from './EvilDesignContent';
 
 export const projectContentMap = {
+  'evil-design': EvilDesignContent,
   signal: SignalContent,
   'user-os': UOSContent,
   wearable: WearableContent,

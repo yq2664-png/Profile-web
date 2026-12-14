@@ -2,6 +2,23 @@ const LIVE_SITE = 'https://user-perspective-simulator-production.up.railway.app/
 export const SIGNAL_LIVE = 'https://signal-production-d8d9.up.railway.app/feed';
 
 export const projects = {
+  'evil-design': {
+    slug: 'evil-design',
+    title: 'Evil Design Skill',
+    home: {
+      description: 'An AI skill for stably generating webpage design preference pairs.',
+      tags: [],
+      cover: null,
+      coverAlt: '',
+    },
+    page: {
+      title: 'Evil Design Skill',
+      hero: null,
+      meta: [],
+      sections: [],
+    },
+  },
+
   signal: {
     slug: 'signal',
     title: 'Signal',
@@ -312,7 +329,15 @@ export const projects = {
   },
 };
 
-export const homeWorkSlugs = ['signal', 'user-os', 'wearable', 'sensory', 'ideation', 'undergraduate'];
+export const homeWorkSlugs = [
+  'evil-design',
+  'signal',
+  'user-os',
+  'wearable',
+  'sensory',
+  'ideation',
+  'undergraduate',
+];
 
 export function getProject(slug) {
   return projects[slug] ?? null;

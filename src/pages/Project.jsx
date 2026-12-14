@@ -97,7 +97,9 @@ export default function Project() {
           />
         )
       ) : null}
-      <ProjectMeta items={page.meta} actionLink={page.metaAction} />
+      {page.meta?.length ? (
+        <ProjectMeta items={page.meta} actionLink={page.metaAction} />
+      ) : null}
       {CustomContent ? <CustomContent /> : <ProjectContent sections={page.sections} />}
     </div>
   );

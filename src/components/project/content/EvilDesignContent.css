@@ -1,0 +1,27 @@
+.evil-demo {
+  margin-top: 32px;
+}
+
+.evil-demo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 12px 20px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  color: var(--text);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  transition: background-color 160ms, color 160ms;
+}
+
+.evil-demo-link:hover {
+  background-color: var(--text);
+  color: var(--bg, #fff);
+}
+
+.evil-demo-link:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
